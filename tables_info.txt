@@ -1,0 +1,10 @@
+                                Access privileges
+ Schema |    Name     | Type  | Access privileges | Column privileges | Policies 
+--------+-------------+-------+-------------------+-------------------+----------
+ public | customers   | table |                   |                   | 
+ public | deliveries  | table |                   |                   | 
+ public | orders      | table |                   |                   | 
+ public | restaurants | table |                   |                   | 
+ public | riders      | table |                   |                   | 
+(5 rows)
+
