@@ -1,0 +1,10 @@
+                                          List of relations
+ Schema |    Name     | Type  |    Owner     | Persistence | Access method |    Size    | Description 
+--------+-------------+-------+--------------+-------------+---------------+------------+-------------
+ public | customers   | table | rishabhverma | permanent   | heap          | 8192 bytes | 
+ public | deliveries  | table | rishabhverma | permanent   | heap          | 8192 bytes | 
+ public | orders      | table | rishabhverma | permanent   | heap          | 40 kB      | 
+ public | restaurants | table | rishabhverma | permanent   | heap          | 8192 bytes | 
+ public | riders      | table | rishabhverma | permanent   | heap          | 8192 bytes | 
+(5 rows)
+
